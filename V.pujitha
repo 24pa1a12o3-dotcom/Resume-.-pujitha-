@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume - Veeravalli Pujitha</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .resume {
+            max-width: 800px;
+            margin: auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+
+        .role {
+            text-align: center;
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #1f4fd8;
+            border-bottom: 2px solid #1f4fd8;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        p, li {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f0f3ff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume">
+
+    <h1>Veeravalli Pujitha</h1>
+    <div class="role">
+        Aspiring Backend Developer
+    </div>
+
+    <h2>Career Objective</h2>
+    <p>
+        Motivated B.Tech student seeking an entry-level opportunity as a <strong>Backend Developer</strong>,
+        eager to apply problem-solving skills, programming knowledge, and continuous learning
+        to build scalable and efficient software solutions.
+    </p>
+
+    <h2>Personal Details</h2>
+    <p><strong>Gender:</strong> Female</p>
+    <p><strong>Marital Status:</strong> Single</p>
+    <p><strong>Age:</strong> 19</p>
+
+    <h2>Education</h2>
+    <table>
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Grade / CGPA</th>
+        </tr>
+        <tr>
+            <td>B.Tech</td>
+            <td>Vishnu Institute of Technology, Bhimavaram</td>
+            <td>2024 – 2028</td>
+            <td>CGPA: 9.73</td>
+        </tr>
+        <tr>
+            <td>Intermediate</td>
+            <td>VIT Junior College, Narasaraopet</td>
+            <td>2022 – 2024</td>
+            <td>98.3%</td>
+        </tr>
+        <tr>
+            <td>10th Class</td>
+            <td>Oxford High School, Narasaraopet</td>
+            <td>2022</td>
+            <td>95.5%</td>
+        </tr>
+    </table>
+
+    <h2>Skills & Achievements</h2>
+    <ul>
+        <li>Participated in Hackathons such as <strong>Garuda</strong></li>
+        <li>Achieved <strong>Silver Elite</strong> in NPTEL Java Programming Course</li>
+        <li>Basic knowledge of Java and Backend Development concepts</li>
+        <li>Problem-solving and logical thinking</li>
+    </ul>
+
+    <h2>Job Experience</h2>
+    <p>
+        <strong>Fresher</strong> – Actively seeking opportunities related to <strong>Backend Developer</strong> roles.
+    </p>
+
+</div>
+
+</body>
+</html>
